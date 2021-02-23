@@ -3,3 +3,5 @@
 [Functional Requirements Document](https://github.com/vvaldez13/MyLifesAssistant/wiki/Functional-Requirements-Document)
 
 [Original Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Pics.png)
+
+[Improved Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Improved%20Use-Case%20Diagram.png)
