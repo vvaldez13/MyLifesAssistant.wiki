@@ -10,4 +10,4 @@
 
 [Login Sequence Diagram]
 
-[Upload Syllabus Diagram]
+[Upload Syllabus Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Syllabus.png)
