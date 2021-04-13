@@ -5,3 +5,9 @@
 [Original Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Pics.png)
 
 [Improved Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Improved%20Use-Case%20Diagram.png)
+
+[Registration Sequence Diagram]
+
+[Login Sequence Diagram]
+
+[Upload Syllabus Diagram]
