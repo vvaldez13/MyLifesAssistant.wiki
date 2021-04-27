@@ -6,6 +6,8 @@
 
 [Improved Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Improved%20Use-Case%20Diagram.png)
 
+[Create Account]
+
 [Registration Sequence Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Exercise-3.png)
 
 [Login Sequence Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Exercise-4.png)
@@ -13,3 +15,11 @@
 [Upload Syllabus Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Syllabus.png)
 
 [Enter Other Obligations](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-9.png)
+
+[Enter Work Schedule]
+
+[Schedule Created]
+
+[Notify Users For Upcoming Arrangements]
+
+[Premium Version Upgrade]
