@@ -23,3 +23,5 @@
 [Notify Users For Upcoming Arrangements](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-14.png)
 
 [Premium Version Upgrade](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-10.png)
+
+[Schedule Created](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-15.png)
