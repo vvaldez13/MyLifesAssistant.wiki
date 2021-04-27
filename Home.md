@@ -26,4 +26,5 @@
 
 [Premium Version Upgrade](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-10.png)
 
+[Custom Templates](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-16.png)
 
