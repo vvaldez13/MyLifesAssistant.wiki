@@ -22,4 +22,4 @@
 
 [Notify Users For Upcoming Arrangements]
 
-[Premium Version Upgrade]
+[Premium Version Upgrade](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-10.png)
