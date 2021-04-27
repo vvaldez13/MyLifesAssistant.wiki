@@ -12,4 +12,4 @@
 
 [Upload Syllabus Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Syllabus.png)
 
-[Enter Other Obligations]
+[Enter Other Obligations](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-9.png)
