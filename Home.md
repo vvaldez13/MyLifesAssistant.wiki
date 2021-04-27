@@ -16,7 +16,7 @@
 
 [Enter Other Obligations](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-9.png)
 
-[Enter Work Schedule]
+[Enter Work Schedule](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-12.png)
 
 [Schedule Created](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-13.png)
 
