@@ -6,7 +6,7 @@
 
 [Improved Use-Case Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/pics/Improved%20Use-Case%20Diagram.png)
 
-[Create Account]
+[Create Account](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/VALDEZ-VICTORIA-11.png)
 
 [Registration Sequence Diagram](https://raw.githubusercontent.com/vvaldez13/MyLifesAssistant/main/Valdez-Victoria-Exercise-3.png)
 
